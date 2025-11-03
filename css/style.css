@@ -1,0 +1,72 @@
+/* All Common CSS Start  */
+*{
+    margin: 0;
+    padding:0;
+    outline:0;
+    box-sizing:broder-box;
+    font-family: "poppins", sans-serif;
+}
+a{
+    text-decoration:none;
+
+}
+ul{
+    list-style-type:none;
+}
+.container{
+    width:1210px;
+    margin:0 auto;
+}
+/* All Common CSS End   */
+
+
+/* Header Part Start  */
+#headerPart{
+    background: rgb(144, 203, 203);
+   
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul{
+    display: flex;
+    align-items: center;
+
+}
+    
+}
+.menu ul li a{
+    padding: 0 25px;
+    line-height: 70px;
+    font-weight: 400;
+    font:14px;
+    text-transform: uppercase;
+    color: black;
+}
+.button a{
+    padding: 10px 20px;
+    background:#5E3BEE ;
+    
+    border-radius: 50px;
+    color: #fff;
+     font-weight: 500;
+    font:14px;
+    text-transform: uppercase; 
+}
+.button a i{
+    margin-left:10px;
+}
+/* Header Part Start  */
+
+/* Header Part Start  */
+/* Header Part Start  */
+
+/* Header Part Start  */
+/* Header Part Start  */
+
+/* Header Part Start  */
+/* Header Part Start  */
+
+/* Header Part Start  */
+/* Header Part Start  */
